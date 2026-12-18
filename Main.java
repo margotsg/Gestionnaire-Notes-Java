@@ -18,9 +18,23 @@ public class Main {
         }
 
         double moyenne = somme / nombre;
+        double minimum = notes[0];
+        double maximum = notes[0];
+
+        for (int i = 0; i < nombre; i++) {
+            if (notes[i] < minimum) {
+                minimum = notes[i];
+            }
+
+            if (notes[i] > maximum) {
+                maximum = notes[i];
+            }
+        }
 
         System.out.println("Notes enregistrees avec succes !");
         System.out.printf("Moyenne : %.2f/20%n", moyenne);
+        System.out.println("Note minimale : " + minimum + "/20");
+        System.out.println("Note maximale : " + maximum + "/20");
 
         clavier.close();
     }
