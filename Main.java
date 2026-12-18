@@ -9,13 +9,19 @@ public class Main {
         int nombre = clavier.nextInt();
 
         double[] notes = new double[nombre];
+        double somme = 0;
 
         for (int i = 0; i < nombre; i++) {
             System.out.print("Saisir la note " + (i + 1) + " : ");
             notes[i] = clavier.nextDouble();
+            somme = somme + notes[i];
         }
 
+        double moyenne = somme / nombre;
+
         System.out.println("Notes enregistrees avec succes !");
+        System.out.printf("Moyenne : %.2f/20%n", moyenne);
+
         clavier.close();
     }
 }
