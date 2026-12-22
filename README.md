@@ -82,7 +82,7 @@ Compiler le programme :
 
 
 
-`javac Main.java`
+`javac src/Main.java`
 
 
 
@@ -90,7 +90,7 @@ Exécuter le programme :
 
 
 
-`java Main`
+`java -cp src Main`
 
 
 
